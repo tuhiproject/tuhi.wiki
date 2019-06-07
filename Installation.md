@@ -23,7 +23,7 @@ $> flatpak-builder --user build-dir --force-clean org.freedesktop.tuhi.json
 $> flatpak-builder --run build-dir org.freedesktop.tuhi.json tuhi
 [ tuhi is now running, background it or start a new shell ]
 $> flatpak-builder --run build-dir org.freedesktop.tuhi.json tuhi-kete
-[ kete is the 
+[ kete is the commandline utility to interact with tuhi ]
 ```
 
 No system dependencies are installed, removing the `build-dir` will remove all installed files.
