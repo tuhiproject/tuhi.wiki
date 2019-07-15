@@ -1,3 +1,16 @@
+# Running from git
+
+Tuhi can run from the git repository without the need to build anything. Simply check out the code and run `tuhi.py` from the git repository.
+
+```
+ $> git clone http://github.com/tuhiproject/tuhi
+ $> cd tuhi
+ $> ./tuhi.py
+```
+
+
+# Installation using setuptools
+
 Tuhi is a pure python program and uses [setuptools](https://setuptools.readthedocs.io/en/latest/) for installation. The installation procedure is the default sequence of commands for any `setup.py`-based project:
 
 ```
@@ -8,6 +21,8 @@ Tuhi is a pure python program and uses [setuptools](https://setuptools.readthedo
 ```
 
 Please see the  [setuptools](https://setuptools.readthedocs.io/en/latest/)  documentation for more information.
+
+# Installation through flatpak
 
 Alternatively, you can build a local [flatpak](https://flatpak.org/) and run that. For that, you need the correct SDK installed
 ```
