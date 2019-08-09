@@ -1,5 +1,7 @@
 # Terminology
 
+The terminology below is largely relevant to developers.
+
 Wacom Ink devices are Bluetooth LE devices and all communication is wireless. Tuhi uses a number of specific terms to interact with those devices:
 
 - `Searching` means Tuhi is looking for **new** devices (i.e. those not previously connected with Tuhi)
