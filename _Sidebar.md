@@ -3,3 +3,4 @@
 * [[Development]]
   * [[Terminology]]
   * [[Using kete]]
+  * [[Log files]]
