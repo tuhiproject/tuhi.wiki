@@ -15,7 +15,7 @@ To build Tuhi, run the following commands:
 
 Note the special binary `tuhi.devel`, it is provided to run everything from the git repository.
 
-# Installation
+## Installation from git
 
 To install, simply run `ninja -C builddir install` after the `meson` stage:
 
