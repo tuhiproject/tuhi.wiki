@@ -9,4 +9,4 @@ It provides a simple GUI to download and display the drawings from the device. D
 - [[Development]]
 
 
-Tuhi is the Maori word for "to draw".
+Tuhi is the Maōri word for "to draw".
