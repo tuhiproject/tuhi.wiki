@@ -29,7 +29,7 @@ To install, simply run `ninja -C builddir install` after the `meson` stage:
 
 Note that we now run `tuhi` instead of `tuhi.devel` - this is the system-installed version that uses system-wide modules.
 
-# Installation through flatpak
+# Installation as locally-built flatpak
 
 Alternatively, you can build a local [flatpak](https://flatpak.org/) and run that. For that, you need the correct SDK installed
 ```
