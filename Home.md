@@ -8,5 +8,12 @@ It provides a simple GUI to download and display the drawings from the device. D
 - [[Using Tuhi]]
 - [[Development]]
 
-
 Tuhi is the Maōri word for "to draw".
+
+## Supported devices
+
+Devices tested and known to be supported:
+
+- Bamboo Spark
+- Bamboo Slate
+- Intuos Pro Paper
