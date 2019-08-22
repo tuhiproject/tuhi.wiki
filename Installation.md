@@ -52,3 +52,5 @@ To remove Tuhi, run `flatpak remove org.freedesktop.Tuhi`.
 Tuhi is packaged in the following distributions: 
 
 - Arch linux: https://aur.archlinux.org/packages/tuhi-git/
+
+Note that we have little influence over the distribution packages and cannot guarantee that they are up-to-date.
