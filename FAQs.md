@@ -18,4 +18,4 @@ First: if Tuhi crashed, it's likely that the drawing didn't get deleted from the
 
 Second: We have lots of [log files](../Log-files) which will be useful to debug why it's crashing. Please look at [Reporting Bugs](../Reporting-Bugs) for the next steps. While the data is not lost, it's unlikely we can convert it to the desired format until the bug is fixed.
 
-Third: Go to the [Recovering Drawings](../Recovering-Drawings) page and follow the instructions there.
+Third: Go to the [Recovering Drawings](Recovering-Drawings) page and follow the instructions there.
