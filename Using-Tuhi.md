@@ -21,6 +21,8 @@ When Tuhi is first started, it will start the [[registration|Terminology]] proce
 <img src="https://raw.githubusercontent.com/tuhiproject/tuhi/screenshots/register-step3.png" width="25%" alt="A screenshot of the main window">
 <p>
 
+This process is only required once per device and only on the first startup. However, if the device is registered with other clients (e.g. Wacom Inkspace) the device will need to be re-registered. Tuhi will prompt for that.
+
 ## Rotating, saving and deleting a drawing
 
 On mouse-over on any drawing, Tuhi displays the possible actions for this drawing.
