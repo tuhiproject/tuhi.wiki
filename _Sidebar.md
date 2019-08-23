@@ -5,3 +5,4 @@
   * [[Using kete]]
   * [[Log files]]
 * [[FAQs]]
+* [[Reporting Bugs]]
