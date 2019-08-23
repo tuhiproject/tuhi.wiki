@@ -4,3 +4,4 @@
   * [[Terminology]]
   * [[Using kete]]
   * [[Log files]]
+* [[FAQs]]
