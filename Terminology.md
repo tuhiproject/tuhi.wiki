@@ -1,6 +1,6 @@
 # Terminology
 
-The terminology below is largely relevant to developers.
+The terminology below is largely relevant to developers, the GUI hides it all away.
 
 Wacom Ink devices are Bluetooth LE devices and all communication is wireless. Tuhi uses a number of specific terms to interact with those devices:
 
