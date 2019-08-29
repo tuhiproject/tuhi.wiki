@@ -1,6 +1,10 @@
 Downloading drawings from a tablet is destructive - the drawings get deleted after a successful download. So we *really* want to make sure we don't screw things up and log as much as possible to recover the data if need be.
 
-The default directory for all of Tuhi's data storage is `$XDG_DATA_DIR/tuhi`, usually `$HOME/.local/share/tuhi/`. Inside are the various data files Tuhi uses.
+The default directory for all of Tuhi's data storage is `$XDG_DATA_DIR/tuhi`
+- for normal Tuhi invocations, that usually resolves to `$HOME/.local/share/tuhi/`. 
+- for the Tuhi flatpak, this usually resolves to `$HOME/.var/app/org.freedesktop.Tuhi`
+
+Inside are the various data files Tuhi uses.
 
 An example for the files in that directory:
 
