@@ -1,5 +1,6 @@
 * [[Installation]]
 * [[Using Tuhi]]
+  * [[Live mode]]
 * [[Development]]
   * [[Terminology]]
   * [[Using kete]]
